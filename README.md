@@ -1,3 +1,25 @@
+# Anime Catalog Explorer
+
+## Narasi Proyek
+
+**Anime Catalog** adalah sebuah aplikasi web modern yang dibangun menggunakan framework Next.js untuk memberikan pengalaman eksplorasi data anime secara dinamis dan efisien. Proyek ini dirancang untuk memenuhi kompetensi praktis dalam integrasi data eksternal dan pengelolaan alur kerja aplikasi web berbasis platform.
+
+Aplikasi ini mengintegrasikan API publik (seperti Jikan API) untuk menyajikan informasi real-time kepada pengguna. Keunggulan utama dari proyek ini adalah implementasi tiga teknik rendering utama sesuai standar pengembangan web modern:
+
+### Teknik Rendering yang Diimplementasikan
+
+- **Static Site Generation (SSG)**: Digunakan pada halaman koleksi anime populer untuk memastikan performa pemuatan yang cepat dan optimasi SEO.
+
+- **Server-Side Rendering (SSR)**: Diterapkan pada halaman detail atau kategori yang memerlukan data paling mutakhir langsung dari server.
+
+- **Client-Side Rendering (CSR)**: Diimplementasikan pada fitur pencarian interaktif dan filter untuk memberikan pengalaman pengguna yang responsif tanpa reload halaman.
+
+### State Management
+
+Selain aspek rendering, aplikasi ini menerapkan State Management yang efektif (melalui useState atau Global State) untuk mengelola interaksi pengguna, seperti fitur daftar favorit atau watchlist.
+
+---
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
