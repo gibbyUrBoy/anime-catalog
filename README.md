@@ -1,7 +1,5 @@
 # Anime Catalog Explorer
 
-## Narasi Proyek
-
 **Anime Catalog** adalah sebuah aplikasi web modern yang dibangun menggunakan framework Next.js untuk memberikan pengalaman eksplorasi data anime secara dinamis dan efisien. Proyek ini dirancang untuk memenuhi kompetensi praktis dalam integrasi data eksternal dan pengelolaan alur kerja aplikasi web berbasis platform.
 
 Aplikasi ini mengintegrasikan API publik (seperti Jikan API) untuk menyajikan informasi real-time kepada pengguna. Keunggulan utama dari proyek ini adalah implementasi tiga teknik rendering utama sesuai standar pengembangan web modern:
