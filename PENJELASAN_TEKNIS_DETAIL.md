@@ -1,5 +1,5 @@
 # PENJELASAN TEKNIS DETAIL - Anime Catalog Application
-## Referensi Code untuk Presentasi & Nilai Tambahan
+## Referensi Code untuk Presentasi 
 
 ---
 
